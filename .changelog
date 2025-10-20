@@ -1,0 +1,11 @@
+= 1.0.0 =
+* Initial release
+* Google Drive integration with OAuth 2.0
+* Posts Maintenance functionality
+* WP-CLI commands
+* Comprehensive unit tests
+
+
+
+
+

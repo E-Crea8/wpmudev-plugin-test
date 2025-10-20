@@ -1,0 +1,92 @@
+/**
+ * Posts Maintenance Styles
+ *
+ * @package WPMUDEV_PluginTest
+ */
+
+.wpmudev-maintenance-container {
+  margin-top: 20px;
+}
+
+.wpmudev-maintenance-container .card {
+  max-width: 100%;
+  margin-bottom: 20px;
+  padding: 20px;
+}
+
+.progress-bar-container {
+  width: 100%;
+  height: 30px;
+  background-color: #f0f0f0;
+  border-radius: 4px;
+  overflow: hidden;
+  margin: 15px 0;
+  border: 1px solid #ddd;
+}
+
+.progress-bar {
+  height: 100%;
+  background-color: #2271b1;
+  text-align: center;
+  line-height: 30px;
+  color: white;
+  font-weight: bold;
+  transition: width 0.3s ease;
+  min-width: 40px;
+}
+
+.status-idle {
+  color: #999;
+}
+
+.status-running {
+  color: #2271b1;
+  font-weight: bold;
+}
+
+.status-completed {
+  color: #00a32a;
+  font-weight: bold;
+}
+
+.status-error {
+  color: #d63638;
+  font-weight: bold;
+}
+
+#progress-details {
+  font-style: italic;
+  color: #666;
+  margin-top: 10px;
+}
+
+.scan-status-info p {
+  margin: 10px 0;
+}
+
+#scan-settings-form fieldset label {
+  display: block;
+  margin: 5px 0;
+}
+
+#start-scan-btn .dashicons {
+  margin-top: 3px;
+  margin-right: 5px;
+}
+
+#cancel-scan-btn {
+  margin-left: 10px;
+}
+
+.wpmudev-maintenance-container .form-table th {
+  width: 200px;
+}
+
+#scan-results .wp-list-table {
+  margin-top: 15px;
+}
+
+
+
+
+
